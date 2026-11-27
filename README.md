@@ -105,6 +105,9 @@ This repository is a source-code portfolio, not a production deployment. Source 
 - Eelis Toikka
 - Daniel Nesbitt
 
+## My contribution — Elisavet Tsifopanopoulou
+
+Coordinated development and integration, with substantial contributions to the main Streamlit application, conversation flow, consent handling and safety fallbacks. Developed the source-backed guidance component and offline evaluation runner, and implemented regression tests and technical documentation.
 The original team used AI tools to assist with requirements, implementation, debugging, tests and documentation. See [AI_USAGE.md](AI_USAGE.md).
 
 ## Provenance and third-party material
