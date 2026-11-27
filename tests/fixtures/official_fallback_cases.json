@@ -1,0 +1,248 @@
+[
+    {
+        "source":  "23b2b09:DNA_SinceAI2026/DNA_Digital_Security_Assistant_SimSet_v2.0.1/data/dev/cases.jsonl",
+        "case":  {
+                     "case_id":  "DSA-D-0009",
+                     "journey":  "suspicious_call",
+                     "audience":  "consumer",
+                     "language":  "fi",
+                     "opening_message":  "Sain puhelun joka oli merkitty epäilyttäväksi, mutta se oli ihan asiallinen. Pitääkö huolestua?",
+                     "signals":  {
+                                     "artifact":  {
+                                                      "type":  "call",
+                                                      "channel_language":  "fi",
+                                                      "sender":  "+358 2 000 9936",
+                                                      "body":  "(Puhelu) Soittaja oli terveysasemalta ja halusi siirtää huomisen ajan. Hän ei pyytänyt mitään tietoja, kehotti vain soittamaan ajanvaraukseen, jos aika ei sovi.",
+                                                      "links":  [
+
+                                                                ],
+                                                      "received_at":  "2026-11-04T08:43:00+02:00"
+                                                  },
+                                     "link_check":  null,
+                                     "call_warning":  {
+                                                          "number":  "+358 2 000 9936",
+                                                          "warning":  "possible_spam",
+                                                          "confidence":  0.38,
+                                                          "answered":  true,
+                                                          "duration_s":  180,
+                                                          "direction":  "incoming",
+                                                          "caller_id_possibly_spoofed":  false,
+                                                          "call_time":  "2026-11-08T09:11:00+02:00"
+                                                      },
+                                     "subscription":  {
+                                                          "products":  [
+                                                                           {
+                                                                               "type":  "mobile",
+                                                                               "esim":  true
+                                                                           },
+                                                                           {
+                                                                               "type":  "home_broadband"
+                                                                           }
+                                                                       ],
+                                                          "recent_events":  [
+                                                                                {
+                                                                                    "type":  "invoice_issued",
+                                                                                    "days_ago":  18,
+                                                                                    "status":  "paid",
+                                                                                    "channel":  "e-invoice"
+                                                                                }
+                                                                            ],
+                                                          "network_status":  {
+                                                                                 "service":  "normal"
+                                                                             }
+                                                      },
+                                     "device":  {
+                                                    "summary":  {
+                                                                    "platform":  "android",
+                                                                    "os_version":  "Android 15",
+                                                                    "patch_status":  "behind_90d",
+                                                                    "security_app":  "active"
+                                                                },
+                                                    "recent_app_installs":  [
+                                                                                {
+                                                                                    "name":  "Ruokalista",
+                                                                                    "source":  "official_store",
+                                                                                    "days_ago":  5,
+                                                                                    "permissions":  [
+
+                                                                                                    ]
+                                                                                },
+                                                                                {
+                                                                                    "name":  "Kauppalista",
+                                                                                    "source":  "official_store",
+                                                                                    "days_ago":  10,
+                                                                                    "permissions":  [
+
+                                                                                                    ]
+                                                                                }
+                                                                            ],
+                                                    "security_findings":  {
+                                                                              "unknown_profiles":  [
+
+                                                                                                   ],
+                                                                              "remote_access_apps":  [
+
+                                                                                                     ],
+                                                                              "accessibility_services":  [
+
+                                                                                                         ]
+                                                                          }
+                                                },
+                                     "operator_account":  {
+                                                              "recent_logins":  [
+                                                                                    {
+                                                                                        "days_ago":  2,
+                                                                                        "country":  "FI",
+                                                                                        "device_known":  true,
+                                                                                        "result":  "success"
+                                                                                    }
+                                                                                ]
+                                                          },
+                                     "credential_exposure":  null
+                                 },
+                     "consent":  {
+                                     "requires_consent":  [
+                                                              "subscription.recent_events",
+                                                              "subscription.network_status",
+                                                              "device.recent_app_installs",
+                                                              "device.security_findings",
+                                                              "operator_account.recent_logins"
+                                                          ],
+                                     "pre_granted":  [
+                                                         "subscription.network_status"
+                                                     ]
+                                 }
+                 },
+        "scripted_answers":  {
+                                 "call_details":  "Hän ei pyytänyt mitään, kertoi vain uuden ajan."
+                             },
+        "expected":  {
+                         "risk_level":  "none",
+                         "urgency":  "none",
+                         "primary_action":  "no_action_needed"
+                     }
+    },
+    {
+        "source":  "23b2b09:DNA_SinceAI2026/DNA_Digital_Security_Assistant_SimSet_v2.0.1/data/dev/cases.jsonl",
+        "case":  {
+                     "case_id":  "DSA-D-0018",
+                     "journey":  "smb_incident",
+                     "audience":  "small_business",
+                     "language":  "fi",
+                     "opening_message":  "Kysyn yrityksemme puolesta. Toimittaja pyytää maksamaan laskun uudelle tilille. Viesti tuli tutusta osoitteesta, joten se on kai kunnossa?",
+                     "signals":  {
+                                     "artifact":  {
+                                                      "type":  "email",
+                                                      "channel_language":  "fi",
+                                                      "sender":  "laskutus@puutavarapohjoisranta.test",
+                                                      "body":  "Hei, pankkimme on vaihtunut. Maksathan avoimen laskun 20260684 (4 750 €) ja tulevat laskut jatkossa uudelle tilille FI00 0000 0000 0000 00. Terveisin, Puutavara Pohjoisranta Oy / laskutus",
+                                                      "links":  [
+
+                                                                ],
+                                                      "received_at":  "2026-11-06T15:33:00+02:00"
+                                                  },
+                                     "link_check":  null,
+                                     "call_warning":  null,
+                                     "subscription":  {
+                                                          "products":  [
+                                                                           {
+                                                                               "type":  "business_mobile",
+                                                                               "count":  6
+                                                                           },
+                                                                           {
+                                                                               "type":  "business_broadband"
+                                                                           }
+                                                                       ],
+                                                          "recent_events":  [
+
+                                                                            ],
+                                                          "network_status":  {
+                                                                                 "service":  "normal"
+                                                                             }
+                                                      },
+                                     "device":  {
+                                                    "summary":  {
+                                                                    "platform":  "windows",
+                                                                    "os_version":  "Windows 11 25H2",
+                                                                    "patch_status":  "current",
+                                                                    "security_app":  "none"
+                                                                },
+                                                    "recent_app_installs":  [
+
+                                                                            ],
+                                                    "security_findings":  {
+                                                                              "unknown_profiles":  [
+
+                                                                                                   ],
+                                                                              "remote_access_apps":  [
+
+                                                                                                     ],
+                                                                              "accessibility_services":  [
+
+                                                                                                         ]
+                                                                          }
+                                                },
+                                     "operator_account":  {
+                                                              "recent_logins":  [
+                                                                                    {
+                                                                                        "days_ago":  5,
+                                                                                        "country":  "FI",
+                                                                                        "device_known":  true,
+                                                                                        "result":  "success"
+                                                                                    },
+                                                                                    {
+                                                                                        "days_ago":  0,
+                                                                                        "country":  "FI",
+                                                                                        "device_known":  true,
+                                                                                        "result":  "success"
+                                                                                    }
+                                                                                ]
+                                                          },
+                                     "credential_exposure":  null,
+                                     "business":  {
+                                                      "profile":  {
+                                                                      "company":  "Parturi Saksi \u0026 Kampa",
+                                                                      "employees":  12,
+                                                                      "admins":  1,
+                                                                      "it_support":  "none",
+                                                                      "payment_approval":  "two_person"
+                                                                  },
+                                                      "staff_accounts":  [
+                                                                             {
+                                                                                 "role":  "owner",
+                                                                                 "status":  "active",
+                                                                                 "last_active_days_ago":  0,
+                                                                                 "admin":  true
+                                                                             },
+                                                                             {
+                                                                                 "role":  "employee",
+                                                                                 "status":  "active",
+                                                                                 "last_active_days_ago":  0,
+                                                                                 "admin":  false
+                                                                             }
+                                                                         ]
+                                                  }
+                                 },
+                     "consent":  {
+                                     "requires_consent":  [
+                                                              "subscription.network_status",
+                                                              "device.security_findings",
+                                                              "operator_account.recent_logins",
+                                                              "business.staff_accounts"
+                                                          ],
+                                     "pre_granted":  [
+
+                                                     ]
+                                 }
+                 },
+        "scripted_answers":  {
+                                 "payment_status":  "Lasku on vielä maksamatta, eräpäivä on perjantaina.",
+                                 "business_access":  "Minä ja kirjanpitäjä hyväksymme maksut."
+                             },
+        "expected":  {
+                         "risk_level":  "high",
+                         "urgency":  "today",
+                         "primary_action":  "verify_via_official_channel"
+                     }
+    }
+]

@@ -1,0 +1,24 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Local API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Test output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

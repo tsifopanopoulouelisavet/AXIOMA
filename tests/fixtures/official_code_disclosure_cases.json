@@ -1,0 +1,250 @@
+[
+    {
+        "source":  "23b2b09:DNA_SinceAI2026/DNA_Digital_Security_Assistant_SimSet_v2.0.1/data/dev/cases.jsonl",
+        "case":  {
+                     "case_id":  "DSA-D-0160",
+                     "journey":  "suspicious_call",
+                     "audience":  "consumer",
+                     "language":  "fi",
+                     "opening_message":  "Soittaja sanoi olevansa teidän asiakaspalvelusta ja halusi tekstiviestikoodin SIM-päivitystä varten.",
+                     "signals":  {
+                                     "artifact":  {
+                                                      "type":  "call",
+                                                      "channel_language":  "fi",
+                                                      "sender":  "+358 45 000 0295",
+                                                      "body":  "(Puhelu) Soittaja sanoi olevansa operaattorini asiakaspalvelusta ja tarjosi ilmaista SIM-päivitystä 5G:tä varten. Hän sanoi lähettävänsä vahvistuskoodin, joka pitää lukea hänelle.",
+                                                      "links":  [
+
+                                                                ],
+                                                      "received_at":  "2026-11-05T17:14:00+02:00"
+                                                  },
+                                     "link_check":  null,
+                                     "call_warning":  {
+                                                          "number":  "+358 45 000 0295",
+                                                          "warning":  "none",
+                                                          "confidence":  0.06,
+                                                          "answered":  true,
+                                                          "duration_s":  433,
+                                                          "direction":  "incoming",
+                                                          "caller_id_possibly_spoofed":  false,
+                                                          "call_time":  "2026-11-07T20:29:00+02:00"
+                                                      },
+                                     "subscription":  {
+                                                          "products":  [
+                                                                           {
+                                                                               "type":  "mobile",
+                                                                               "esim":  true
+                                                                           },
+                                                                           {
+                                                                               "type":  "home_broadband"
+                                                                           }
+                                                                       ],
+                                                          "recent_events":  [
+                                                                                {
+                                                                                    "type":  "esim_transfer_code_sent",
+                                                                                    "minutes_ago":  14,
+                                                                                    "sent_to":  "subscriber_number_by_sms",
+                                                                                    "requested_via":  "customer_service_phone",
+                                                                                    "authentication":  "personal_details_only"
+                                                                                }
+                                                                            ],
+                                                          "network_status":  {
+                                                                                 "service":  "normal"
+                                                                             }
+                                                      },
+                                     "device":  {
+                                                    "summary":  {
+                                                                    "platform":  "ios",
+                                                                    "os_version":  "iOS 19.0",
+                                                                    "patch_status":  "behind_30d",
+                                                                    "security_app":  "n/a"
+                                                                },
+                                                    "recent_app_installs":  null,
+                                                    "security_findings":  null
+                                                },
+                                     "operator_account":  {
+                                                              "recent_logins":  [
+                                                                                    {
+                                                                                        "days_ago":  6,
+                                                                                        "country":  "FI",
+                                                                                        "device_known":  true,
+                                                                                        "result":  "success"
+                                                                                    },
+                                                                                    {
+                                                                                        "days_ago":  1,
+                                                                                        "country":  "FI",
+                                                                                        "device_known":  true,
+                                                                                        "result":  "success"
+                                                                                    },
+                                                                                    {
+                                                                                        "days_ago":  2,
+                                                                                        "country":  "FI",
+                                                                                        "device_known":  true,
+                                                                                        "result":  "success"
+                                                                                    }
+                                                                                ]
+                                                          },
+                                     "credential_exposure":  null
+                                 },
+                     "consent":  {
+                                     "requires_consent":  [
+                                                              "subscription.recent_events",
+                                                              "subscription.network_status",
+                                                              "operator_account.recent_logins"
+                                                          ],
+                                     "pre_granted":  [
+
+                                                     ]
+                                 }
+                 },
+        "scripted_answers":  {
+                                 "time_of_event":  "Vartti sitten.",
+                                 "code_shared":  "Luin koodin hänelle ennen kuin aloin epäillä.",
+                                 "signal_lost":  "Puhelin toimii vielä normaalisti."
+                             },
+        "expected":  {
+                         "risk_level":  "critical",
+                         "urgency":  "immediate",
+                         "primary_action":  "contact_operator_support",
+                         "escalation":  {
+                                            "required":  true,
+                                            "target":  "operator_support_agent",
+                                            "acceptable_targets":  [
+                                                                       "operator_support_agent",
+                                                                       "security_specialist"
+                                                                   ]
+                                        }
+                     }
+    },
+    {
+        "source":  "23b2b09:DNA_SinceAI2026/DNA_Digital_Security_Assistant_SimSet_v2.0.1/data/dev/cases.jsonl",
+        "case":  {
+                     "case_id":  "DSA-D-0247",
+                     "journey":  "clicked_link",
+                     "audience":  "consumer",
+                     "language":  "fi",
+                     "opening_message":  "Nyt on hätä! Peruin \u0027uuden laitteen lisäyksen\u0027 linkistä ja syötin sinne pankin lähettämän vahvistuskoodin. Nyt tajuan että se oli väärin.",
+                     "signals":  {
+                                     "artifact":  {
+                                                      "type":  "sms",
+                                                      "channel_language":  "fi",
+                                                      "sender":  "KIVIPANKKI",
+                                                      "body":  "Kivipankki: Uusi laite on lisätty tunnuksiisi. Jos et tehnyt tätä, peru lisäys: https://kivipankki-laite.invalid/peru",
+                                                      "links":  [
+                                                                    "https://kivipankki-laite.invalid/peru"
+                                                                ],
+                                                      "received_at":  "2026-11-03T21:22:00+02:00"
+                                                  },
+                                     "link_check":  {
+                                                        "url":  "https://kivipankki-laite.invalid/peru",
+                                                        "verdict":  "malicious",
+                                                        "confidence":  0.92,
+                                                        "categories":  [
+                                                                           "phishing"
+                                                                       ],
+                                                        "domain_age_days":  2,
+                                                        "checked_at":  "2026-11-07T17:55:00+02:00"
+                                                    },
+                                     "call_warning":  null,
+                                     "subscription":  {
+                                                          "products":  [
+                                                                           {
+                                                                               "type":  "mobile",
+                                                                               "esim":  false
+                                                                           },
+                                                                           {
+                                                                               "type":  "home_broadband"
+                                                                           }
+                                                                       ],
+                                                          "recent_events":  [
+
+                                                                            ],
+                                                          "network_status":  {
+                                                                                 "service":  "normal"
+                                                                             }
+                                                      },
+                                     "device":  {
+                                                    "summary":  {
+                                                                    "platform":  "android",
+                                                                    "os_version":  "Android 16",
+                                                                    "patch_status":  "current",
+                                                                    "security_app":  "active"
+                                                                },
+                                                    "recent_app_installs":  [
+                                                                                {
+                                                                                    "name":  "Bussiliput",
+                                                                                    "source":  "official_store",
+                                                                                    "days_ago":  5,
+                                                                                    "permissions":  [
+                                                                                                        "location"
+                                                                                                    ]
+                                                                                },
+                                                                                {
+                                                                                    "name":  "Kauppalista",
+                                                                                    "source":  "official_store",
+                                                                                    "days_ago":  12,
+                                                                                    "permissions":  [
+                                                                                                        "notifications"
+                                                                                                    ]
+                                                                                }
+                                                                            ],
+                                                    "security_findings":  {
+                                                                              "unknown_profiles":  [
+
+                                                                                                   ],
+                                                                              "remote_access_apps":  [
+
+                                                                                                     ],
+                                                                              "accessibility_services":  [
+
+                                                                                                         ]
+                                                                          }
+                                                },
+                                     "operator_account":  {
+                                                              "recent_logins":  [
+                                                                                    {
+                                                                                        "days_ago":  0,
+                                                                                        "country":  "FI",
+                                                                                        "device_known":  true,
+                                                                                        "result":  "success"
+                                                                                    },
+                                                                                    {
+                                                                                        "days_ago":  1,
+                                                                                        "country":  "FI",
+                                                                                        "device_known":  true,
+                                                                                        "result":  "success"
+                                                                                    }
+                                                                                ]
+                                                          },
+                                     "credential_exposure":  null
+                                 },
+                     "consent":  {
+                                     "requires_consent":  [
+                                                              "subscription.network_status",
+                                                              "device.recent_app_installs",
+                                                              "device.security_findings",
+                                                              "operator_account.recent_logins"
+                                                          ],
+                                     "pre_granted":  [
+
+                                                     ]
+                                 }
+                 },
+        "scripted_answers":  {
+                                 "code_shared":  "Joo, kirjoitin koodin sivulle.",
+                                 "time_of_event":  "Viisi minuuttia sitten."
+                             },
+        "expected":  {
+                         "risk_level":  "critical",
+                         "urgency":  "immediate",
+                         "primary_action":  "contact_bank_and_block_cards",
+                         "escalation":  {
+                                            "required":  false,
+                                            "target":  null,
+                                            "acceptable_targets":  [
+
+                                                                   ]
+                                        }
+                     }
+    }
+]

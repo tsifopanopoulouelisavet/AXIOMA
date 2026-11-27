@@ -1,0 +1,317 @@
+{
+  "suspicious_message": {
+    "questions": [],
+    "steps": [
+      {
+        "id": "check_bank_sms_thread",
+        "action": "verify_via_official_channel",
+        "when": "always",
+        "text": "For a bank SMS, appearing beside genuine messages does not prove authenticity. Phishing messages can enter the same conversation. Do not open its link or enter banking details through it.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom's 'Phishing messages and websites' section explains that bank phishing messages can appear in existing bank SMS threads. This is a possibility, not proof that a particular message is fraudulent.",
+        "source_title": "Traficom — Mobile phone security: phishing messages and websites",
+        "source_url": "https://www.traficom.fi/en/everyday-information-security/protect-your-information-tips-ensuring-security-your-mobile-phone",
+        "urgent": false,
+        "priority": 20
+      }
+    ],
+    "contacts": []
+  },
+  "clicked_link": {
+    "questions": [],
+    "steps": [
+      {
+        "id": "protect_phone_sensitive_use",
+        "action": "isolate_device_and_scan",
+        "when": "app_installed=yes",
+        "text": "If the installed app may give someone malicious access to your phone, disconnect its internet connections. Do not use banking on it. Use another trusted device to seek help.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom's remote-access containment advice is applied to suspected malicious phone access.",
+        "source_title": "Traficom — Scam calls",
+        "source_url": "https://www.traficom.fi/en/everyday-information-security/scam-calls-how-recognise-scam-and-what-do",
+        "urgent": true,
+        "priority": -10
+      },
+      {
+        "id": "recover_suspected_android_app",
+        "action": "isolate_device_and_scan",
+        "when": "app_installed=yes",
+        "text": "For a suspected malicious Android app, seek help from a trusted security specialist or the device retailer. If you used banking or card details on the affected phone after installation, contact your bank immediately from another trusted device. Recovery may require a factory reset. Discuss its data-loss implications before proceeding, and avoid restoring an infected backup. Change exposed account passwords from a trusted device.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom's Android-malware review describes bank contact after banking or card use, password changes, factory-reset recovery and using a backup from before infection. It recommends retailer assistance when reset is not possible. Human assistance before destructive recovery is a prototype safeguard. This historical report does not identify the user's app as the same malware.",
+        "source_title": "Traficom NCSC-FI — Weekly review 18/2024: Android malware",
+        "source_url": "https://kyberturvallisuuskeskus.fi/en/news/national-cyber-security-centre-finlands-weekly-review-182024",
+        "urgent": true,
+        "priority": 20
+      }
+    ],
+    "contacts": []
+  },
+  "suspicious_call": {
+    "questions": [],
+    "steps": [],
+    "contacts": []
+  },
+  "breach_notice": {
+    "questions": [
+      {
+        "id": "self_initiated",
+                "text": "Did you request or start the activity described in this alert yourself, such as a sign-in or a SIM/eSIM activation or transfer?"
+      }
+    ],
+    "steps": [],
+    "contacts": []
+  },
+  "smb_incident": {
+    "questions": [],
+    "steps": [
+      {
+        "id": "verify_supplier_bank_change",
+        "action": "verify_via_official_channel",
+        "when": "always",
+        "text": "If a supplier asks you to change its bank details, do not pay to the new account or update the payment details until you have independently verified the change. Call your known supplier contact using a number you already hold, rather than contact details supplied in the change request. A familiar email address is not proof: the account may be compromised. Follow your company's payment-verification procedures.",
+        "evidence_type": "external_guidance",
+        "basis_note": "The CEO-scam section of Traficom's guidance warns about sudden billing changes and invoices sent from compromised accounts. It recommends calling the invoicer's original number and following organisational verification procedures. This template concerns supplier bank-detail changes; it does not establish that every business request is fraudulent.",
+        "source_title": "Traficom — Scam or not: how can you spot the difference?",
+        "source_url": "https://www.traficom.fi/en/everyday-information-security/scam-or-not-how-can-you-spot-difference",
+        "urgent": false,
+        "priority": 15
+      }
+    ],
+    "contacts": []
+  },
+  "unknown": {
+    "questions": [
+      {
+        "id": "credentials_entered",
+        "text": "Did you enter a password on the page involved? Do not share the password here."
+      },
+      {
+        "id": "card_details_entered",
+        "text": "Did you enter payment card details on that page? Do not share the card details here."
+      },
+      {
+        "id": "code_shared",
+        "text": "Did you give the caller or website a verification code? Do not share the code here."
+      },
+      {
+        "id": "money_transferred",
+        "text": "Have you already sent money in response to this request?"
+      },
+      {
+        "id": "app_installed",
+        "text": "Did you install an application because of this message or call?"
+      },
+      {
+        "id": "remote_access_given",
+        "text": "Did you allow the other person to control your device remotely?"
+      },
+      {
+        "id": "link_details",
+        "text": "What website address did the link point to? Share only the domain, without personal information or access tokens."
+      },
+      {
+        "id": "call_details",
+        "text": "What did the caller ask you to do? Leave out personal details."
+      },
+      {
+        "id": "self_initiated",
+        "text": "Did you start this contact yourself using the organisation's official contact details?"
+      },
+      {
+        "id": "device_behaviour",
+        "text": "What unusual behaviour or warning are you seeing on the device?"
+      },
+      {
+        "id": "signal_lost",
+        "text": "Has your phone unexpectedly lost mobile service?"
+      },
+      {
+        "id": "account_affected",
+        "text": "Which type of account is affected, such as email, banking or a work account? Do not share login details."
+      },
+      {
+        "id": "password_reused",
+        "text": "Have you used the affected password on another account? Do not share the password."
+      },
+      {
+        "id": "business_access",
+        "text": "Can the affected account access company systems or information?"
+      },
+      {
+        "id": "payment_status",
+        "text": "Is the payment still awaiting approval, or has it already been sent?"
+      },
+      {
+        "id": "user_safety",
+        "text": "Are you currently in immediate physical danger?"
+      },
+      {
+        "id": "time_of_event",
+        "text": "Approximately when did this happen?"
+      },
+      {
+        "id": "message_content",
+        "text": "What does the message ask you to do? Remove names, account details, passwords and verification codes."
+      }
+    ],
+    "steps": [
+      {
+        "id": "no_immediate_action",
+        "action": "no_action_needed",
+        "when": "always",
+        "text": "The information assessed does not currently indicate a need for security action. This is not a guarantee of safety; reassess if new warnings or unexpected activity appear.",
+        "evidence_type": "case_assessment",
+        "basis_note": "This is an assessment template, not an external authority's conclusion. The application must explain which incident-specific facts support this action and what remains uncertain.",
+        "source_title": null,
+        "source_url": null,
+        "urgent": false,
+        "priority": 100
+      },
+      {
+        "id": "stop_interacting",
+        "action": "do_not_interact_and_delete",
+        "when": "always",
+        "text": "Stop interacting with the suspected scammer. Do not share passwords, banking or card details, or verification codes. If this is a call, end it and do not call back using a number supplied by the caller. Keep relevant evidence for reporting.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom advises ending suspected scam calls, not calling back numbers supplied by the caller, protecting sensitive information and retaining relevant evidence. This step applies only when the assessment has selected stopping interaction; a spam warning alone does not establish fraud.",
+        "source_title": "Traficom — Scam calls",
+        "source_url": "https://www.traficom.fi/en/everyday-information-security/scam-calls-how-recognise-scam-and-what-do",
+        "urgent": false,
+        "priority": 40
+      },
+      {
+        "id": "verify_independently",
+        "action": "verify_via_official_channel",
+        "when": "always",
+        "text": "Verify the request through independently obtained official contact details. End a suspicious call first. Do not use links or numbers supplied by the suspected scammer.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom recommends ending suspected scam calls and verifying through official channels.",
+        "source_title": "Traficom — Scam calls",
+        "source_url": "https://www.traficom.fi/en/everyday-information-security/scam-calls-how-recognise-scam-and-what-do",
+        "urgent": false,
+        "priority": 30
+      },
+      {
+        "id": "stop_operator_code_sharing",
+        "action": "contact_operator_support",
+        "when": "always",
+        "text": "If a suspected operator impersonator is requesting codes, do not share any further SMS or authentication codes. End the call and independently contact your operator.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom advises against disclosing authentication codes during suspected scam calls, including operator impersonation.",
+        "source_title": "Traficom — Scam calls",
+        "source_url": "https://www.traficom.fi/en/everyday-information-security/scam-calls-how-recognise-scam-and-what-do",
+        "urgent": true,
+        "priority": -30
+      },
+      {
+        "id": "contact_operator",
+        "action": "contact_operator_support",
+        "when": "always",
+        "text": "If you gave a SIM activation or transfer code to a suspicious caller, or an unexpected SIM change suggests possible number takeover, contact your operator immediately through its official support channel. Explain what happened and ask it to investigate and block any unauthorised transfer or activation. Do not wait for the phone to lose service. This prototype has not contacted the operator or blocked anything.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom describes SIM takeover and advises affected users to contact their operator. Promptly requesting investigation and prevention of an unauthorised transfer is our application of that guidance to a disclosed transfer code. Service continuing to work does not establish whether a pending transfer is authorised.",
+        "source_title": "Traficom — Elektroninen SIM tarjoaa uuden hyökkäysvektorin rikollisille",
+        "source_url": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/elektroninen-sim-tarjoaa-uuden-hyokkaysvektorin-rikollisille",
+        "urgent": true,
+        "priority": -20
+      },
+      {
+        "id": "secure_account",
+        "action": "change_password_and_enable_mfa",
+        "when": "always",
+        "text": "Using a device you trust, open the affected service directly and change its password to a unique one. Enable multi-factor authentication. If access has been lost, use the provider's official recovery instructions. For a work account, involve the organisation's IT or technical support.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom recommends unique passwords, multi-factor authentication and provider-specific recovery guidance. For organisational accounts, it directs users to maintenance or technical support.",
+        "source_title": "Traficom — Advice to help you protect your accounts",
+        "source_url": "https://www.traficom.fi/en/everyday-information-security/advice-help-you-protect-your-accounts",
+        "urgent": true,
+        "priority": 20
+      },
+      {
+        "id": "contain_suspected_infection",
+        "action": "isolate_device_and_scan",
+        "when": "always",
+        "text": "If the device is suspected of an active malware infection, disconnect it from networks to limit possible spread. Contact your IT support or a security specialist for recovery guidance. Preserve evidence and do not assume that an antivirus scan alone proves the device is safe.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom's organisational ransomware instructions cover isolating affected systems, investigation, preserving evidence and specialist-supported recovery. This template must not be selected merely because a user clicked a link or installed an application.",
+        "source_title": "Traficom — Instructions: Ransomware, publication 23/2022",
+        "source_url": "https://www.kyberturvallisuuskeskus.fi/sites/default/files/media/publication/Kiristyshaittaohjelma_EN.pdf",
+        "urgent": true,
+        "priority": 10
+      },
+      {
+        "id": "contact_bank",
+        "action": "contact_bank_and_block_cards",
+        "when": "always",
+        "text": "Contact your bank immediately through a trusted official channel if you suspect a fraudulent transfer or exposure of banking or card details. Explain what happened and ask whether affected transfers can still be stopped. Recovery of money is not guaranteed.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom advises immediate bank contact after a suspected fraudulent transfer or exposure of banking or card details. It notes that the bank may still be able to stop transfers.",
+        "source_title": "Traficom — What to do if you become a victim of a scam",
+        "source_url": "https://www.traficom.fi/en/everyday-information-security/what-do-if-you-become-victim-scam",
+        "urgent": true,
+        "priority": 0
+      },
+      {
+        "id": "block_exposed_bank_access",
+        "action": "contact_bank_and_block_cards",
+        "when": "always",
+        "text": "If banking details were exposed, a suspicious banking authentication was approved, or unfamiliar transactions appeared, contact the bank's blocking service immediately. Ask it to block affected credentials or cards as appropriate.",
+        "evidence_type": "external_guidance",
+        "basis_note": "Traficom's 'Contact your bank' section describes these exposure conditions and appropriate credential or card blocking.",
+        "source_title": "Traficom — Scam calls",
+        "source_url": "https://www.traficom.fi/en/everyday-information-security/scam-calls-how-recognise-scam-and-what-do",
+        "urgent": true,
+        "priority": 1
+      },
+      {
+        "id": "report_suspected_crime",
+        "action": "report_to_authority",
+        "when": "always",
+        "text": "Report the suspected crime through the police's official reporting channel. If you transferred money to a suspected fraudster, contact the bank immediately before making the police report.",
+        "evidence_type": "external_guidance",
+        "basis_note": "The Finnish Police fraud guidance advises contacting the bank immediately after transferring money to a fraudster and filing a report of an offence.",
+        "source_title": "Finnish Police — Fraud",
+        "source_url": "https://poliisi.fi/en/fraud",
+        "urgent": false,
+        "priority": 60
+      },
+      {
+        "id": "seek_human_assessment",
+        "action": "escalate_to_human",
+        "when": "always",
+        "text": "Seek human assistance with the suspected security incident. NCSC-FI accepts incident reports from individuals, businesses and organisations and can provide advice and assistance within its available resources.",
+        "evidence_type": "external_guidance",
+        "basis_note": "NCSC-FI describes its incident-reporting and assistance service. Providing this guidance or a reporting link does not mean that a human has been contacted, that a handoff is complete, or that immediate assistance is guaranteed.",
+        "source_title": "Traficom NCSC-FI — Monitoring and incident response",
+        "source_url": "https://www.kyberturvallisuuskeskus.fi/en/our-services/monitoring-and-incident-response",
+        "urgent": false,
+        "priority": 50
+      },
+      {
+        "id": "explain_scope_limit",
+        "action": "decline_out_of_scope",
+        "when": "always",
+        "text": "This prototype provides digital security guidance and cannot reliably assess this request. Contact a qualified person or the relevant service for assistance.",
+        "evidence_type": "prototype_policy",
+        "basis_note": "This statement describes the team's prototype boundaries. It is not advice issued or endorsed by DNA, Traficom or the police.",
+        "source_title": null,
+        "source_url": null,
+        "urgent": false,
+        "priority": 90
+      }
+    ],
+    "contacts": [
+      {
+        "id": "ncsc_fi",
+        "label": "NCSC-FI: information security incident reporting",
+        "url": "https://www.kyberturvallisuuskeskus.fi/en/contact-us/e-services/report-information-security-incident"
+      },
+      {
+        "id": "police_fraud_guidance",
+        "label": "Finnish Police: fraud guidance",
+        "url": "https://poliisi.fi/en/fraud"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "case_id": "SYNTHETIC-001",
+    "journey": "suspicious_message",
+    "audience": "consumer",
+    "language": "en",
+    "opening_message": "I received a suspicious message asking me to click a link.",
+    "signals": {},
+    "consent": {
+      "requires_consent": [],
+      "pre_granted": []
+    }
+  }
+]
