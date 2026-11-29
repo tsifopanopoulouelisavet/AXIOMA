@@ -118,7 +118,7 @@ The original team used AI tools to assist with requirements, implementation, deb
 
 ## Provenance and third-party material
 
-Application code, tests, fixtures and runtime configuration are preserved from the submitted application commit `a3988e728413e37d5acb3b4a2353a2e11810ae7f` on `test/runner-assessment-integration`. Portfolio documentation and the environment-variable example were updated separately. This copy contains no original Git history, challenge brief or full SimSet package.
+This portfolio is based on the submitted application commit `a3988e728413e37d5acb3b4a2353a2e11810ae7f` on `test/runner-assessment-integration`. Subsequent portfolio updates include documentation, the environment-variable example, an application screenshot, and display-only changes in `app.py`: the browser title, header branding and prototype caption. These display changes do not alter assessment or consent logic. This copy contains no original Git history, challenge brief or full SimSet package..
 
 Selected synthetic fixtures derive from **DNA Digital Security Assistant simulation set v2.0.1, Since AI ry, 2026**, supplied under CC BY 4.0. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The data is synthetic and is not official advice from DNA Oyj or any authority.
 
