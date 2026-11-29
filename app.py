@@ -740,7 +740,7 @@ def evaluate_with_eelis_ai(case: dict, granted: list, answers: dict) -> tuple[di
 # Streamlit Styling (Exact Mockup Match)
 # ------------------------------------------------------------------------------
 def apply_dna_styling():
-    st.set_page_config(page_title="DNA Digital Security", layout="centered")
+    st.set_page_config(page_title="AXIOMA | Digital Security Assistant", layout="centered")
     st.markdown(f"""
     <style>
         .stApp {{
@@ -970,8 +970,7 @@ def render_top_bar():
 
     st.markdown(f"""
     <div class="dna-top-bar">
-        <div>
-            <span class="dna-capsule">DNA</span>
+        <div><span class="dna-capsule">AXIOMA</span>
             <span class="dna-top-title">DIGITAL SECURITY</span>
         </div>
         <div style="color: #6B7280; font-size: 13px; font-weight: 600;">
@@ -986,7 +985,7 @@ def render_hero_banner():
         <div class="dna-hero-tag">SAFETY ASSISTANT</div>
         <h1 class="dna-hero-title">Unsure what to do next?</h1>
         <p class="dna-hero-sub">Tell us what happened. Get clear guidance, one step at a time.</p>
-        <div class="dna-hero-caption">Hackathon prototype • Not a live DNA service</div>
+        <div class="dna-hero-caption">Hackathon prototype • For demonstration only</div>
     </div>
     """, unsafe_allow_html=True)
 
