@@ -7,6 +7,12 @@ AXIOMA is a team-built AI-powered cybersecurity guidance prototype developed for
 It helps users describe suspicious digital incidents, answer relevant clarification questions, and understand risk, urgency and practical next steps.
 
 **Status:** functional hackathon prototype. This is not a production security service. Support handoff is simulated: no DNA agent is contacted, no case is submitted, and no real account or SIM is blocked.
+## Application preview
+
+Portfolio interface with AXIOMA branding.
+<img width="1182" height="838" alt="image" src="https://github.com/user-attachments/assets/71f5e6d5-1deb-4467-8e1b-5ae3769bf6bb" />
+
+
 
 ## Features
 
